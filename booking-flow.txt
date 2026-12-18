@@ -1,1 +1,1 @@
-Booking status: pending confirmation 
+Booking status: auto-confirmed after payment 
